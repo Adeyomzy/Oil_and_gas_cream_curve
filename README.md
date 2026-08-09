@@ -1,6 +1,6 @@
 # Oil & Gas Field Production Analytics Dashboard
 
-### Dashboard Link : [Power BI Dashboard](https://app.powerbi.com/groups/me/reports/)
+### Dashboard Link : [Power BI Dashboard](https://app.powerbi.com/groups/me/reports/](https://github.com/Adeyomzy/Oil_and_gas_field-production-analytics/blob/main/field-production-analytics.pbix)
 
 ## Problem Statement
 
